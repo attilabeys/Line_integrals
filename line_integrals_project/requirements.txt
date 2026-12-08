@@ -1,0 +1,4 @@
+# Runtime dependencies. Tested with Python 3.14.0 on Windows.
+# Matplotlib itself depends on NumPy; project code does not import/use it.
+matplotlib==3.10.8
+shiny==1.9.0
